@@ -3,6 +3,7 @@
 |---|---|
 |CORE_SERVER|コアサーバURL|
 |RN_NAME|リソースノード名|
+|ACCESS_CONTROL_ALLOW_ORIGIN|Access-Control-Allow-Origin レスポンスヘッダー|
 |LOG_LEVEL|ログ出力レベル（デフォルトはinfo）|
 |LOG_MAX_LENGTH|ログ文字列最大長（デフォルト1024）|
 |USE_LOG_UPLOADER|文字列等が設定されている場合にログアップローダを使用する|
