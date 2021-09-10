@@ -9,3 +9,7 @@
 |USE_LOG_UPLOADER|文字列等が設定されている場合にログアップローダを使用する|
 |ACCESS_TOKEN|JWT認証トークン|
 |TOKEN_UPDATE_PATH|JWT更新パス|
+|MONGODB_URL|MongoDB接続URI|
+|MONGODB_SSL_VALIDATE|MongoDB接続オプションのsslValidate|
+|MONGODB_SSL_CA|MongoDB接続オプションのsslCA|
+|MONGODB_TLS_INSECURE|MongoDB接続オプションのtlsInsecure|
